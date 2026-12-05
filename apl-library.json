@@ -1,0 +1,20 @@
+{
+  "name": "vonage_network_auth",
+  "package": "vonage-network-auth",
+  "version": "1.0.0",
+  "title": "مكتبة vonage_network_auth — مكتبة vonage_network_auth للغة APL للغة APL",
+  "description": "مكتبة vonage_network_auth للغة APL. كلمات عربية للغة APL تلف حزمة vonage_network_auth.",
+  "entry": "vonage_network_auth_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "vonage-network-auth"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "vonage_network_auth"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-vonage_network_auth"
+}
